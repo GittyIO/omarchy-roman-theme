@@ -4,9 +4,6 @@ accent = "#74b4f0"
 selection = "#28304d"
 muted = "#4b5578"
 
-splash_accent = "#b58cf2"
-splash_foreground = "#e6ebf7"
-
 background = "#131623"
 dark_background = "#0e101a"
 darker_background = "#090a11"
